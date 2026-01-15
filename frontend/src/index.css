@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-vox-dark: #0f172a;
+  --color-vox-card: #1e293b;
+  --color-vox-accent: #38bdf8;
+  --color-vox-danger: #ef4444;
+  --color-vox-success: #22c55e;
+  --font-sans: 'Inter', sans-serif;
+}
+
+
+body {
+  @apply bg-vox-dark text-white font-sans;
+  background: radial-gradient(circle at top left, #1e293b, #0f172a);
+  min-height: 100vh;
+}
+
+.glass-panel {
+  @apply bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl shadow-xl;
+}
+
+.btn-primary {
+  @apply px-6 py-3 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-xl hover:from-blue-600 hover:to-indigo-700 transition-all shadow-lg hover:shadow-blue-500/25 font-semibold text-white;
+}
+
+.btn-danger {
+  @apply px-6 py-3 bg-gradient-to-r from-red-500 to-rose-600 rounded-xl hover:from-red-600 hover:to-rose-700 transition-all shadow-lg hover:shadow-red-500/25 font-semibold text-white;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
